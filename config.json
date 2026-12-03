@@ -23,6 +23,14 @@
   ],
   "bots": [
     {
+      "name": "BG Career Xpress",
+      "kind": "video",
+      "repo": "bgsarkariresult/BGCareerXpress",
+      "workflow": "quiz-video.yml",
+      "site": "https://bgsarkariresult.github.io/BGCareerXpress/",
+      "tag": "Quiz Video"
+    },
+    {
       "name": "BG Title Updater",
       "repo": "bgsarkariresult/BG-Automation",
       "workflow": "title-updater.yml",
