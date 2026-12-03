@@ -214,6 +214,7 @@
   }
   function progressHTML(p, big) {
     if (!p) return '';
+    if (p.err) return '<small class="bgp-line">⚠ Progress नहीं मिल पाया — 📋 Logs दबाएँ (PIN माँगे तो डालें)</small>';
     const n = p.state === 'ok' ? 10 : Math.min(10, Math.floor(p.pct / 10));
     const bar = '<span class="bgp-fill">' + '▓'.repeat(n) + '</span><span class="bgp-empty">' + '░'.repeat(10 - n) + '</span>';
     let line;
@@ -245,11 +246,18 @@
     if (!PROG.bots.length) return;
     if (!document.hidden) {
       await Promise.all(PROG.bots.slice(0, 6).map(async (b) => {
-        try { PROG.cache.set(progKey(b), await fetchProgress(b)); } catch (_) {}
+        try { PROG.cache.set(progKey(b), await fetchProgress(b)); }
+        catch (_) { if (!PROG.cache.has(progKey(b))) PROG.cache.set(progKey(b), {err:true}); }
       }));
     }
     paintProgressSlots();
     PROG.timer = setTimeout(pollProgress, 10000);
+  }
+
+  function trackProgress(bots) {
+    PROG.bots = (Array.isArray(bots) ? bots : []).filter((b) => b && b.repo);
+    paintProgressSlots();
+    pollProgress();
   }
 
   function render(d) {
@@ -327,9 +335,7 @@
       '<div class="footer"><div><b style="color:var(--ac2)">BG</b> Automation · AI + Automation | Grow Together</div><div class="status-ok">' +
       (d.live_state === 'live' ? '● Systems Operational' : '● Dashboard Online') + '</div></div>';
 
-    PROG.bots = runningBots.filter((b) => b.repo);
-    paintProgressSlots();
-    pollProgress();
+    trackProgress(runningBots);
     paintStatus(d);
     loadTrends();
   }
@@ -490,7 +496,7 @@
   }
 
   // Expose shared functions for the inline scripts in the sub-pages.
-  Object.assign(window,{$,boot,fmt,dayOf,TD,at,st,chip,stats,okRun,esc,ago,time,progressOf,progressHTML});
+  Object.assign(window,{$,boot,fmt,dayOf,TD,at,st,chip,stats,okRun,esc,ago,time,progressOf,progressHTML,progKey,trackProgress});
 
   const current = location.pathname.split('/').pop() || 'index.html';
   if (current === 'index.html') {
