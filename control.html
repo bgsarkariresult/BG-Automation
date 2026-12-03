@@ -250,7 +250,7 @@ function documentaryControls(s){
  '</div></div>';
 }
 /* BG Career Xpress: workflow के चारों inputs */
-function careerState(s){if(!UI.career[s])UI.career[s]={quiz_text:'',title:'',voice:'kokoro',privacy:'unlisted'};return UI.career[s]}
+function careerState(s){if(!UI.career[s])UI.career[s]={quiz_text:'',title:'',voice:'kokoro+madhur',privacy:'unlisted'};return UI.career[s]}
 function setCareerSetting(s,k,v){careerState(s)[k]=String(v)}
 function careerControls(s){
  const p=careerState(s);
@@ -261,7 +261,7 @@ function careerControls(s){
  lab('📝 प्रश्न paste करें','<textarea class="lk" id="cx_quiz_text_'+s+'" rows="8" style="width:100%;box-sizing:border-box;resize:vertical;font-family:inherit"'+on('quiz_text')+' placeholder="शीर्षक&#10;1. प्रश्न...&#10;(a) ...  (b) ...  (c) ...  (d) ...&#10;सही उत्तर: (b)&#10;व्याख्या: ...">'+esc(p.quiz_text)+'</textarea>')+
  lab('🏷️ वीडियो का शीर्षक (खाली = पहली लाइन)','<input class="lk" id="cx_title_'+s+'" value="'+esc(p.title)+'"'+on('title')+' placeholder="वैकल्पिक">')+
  '<div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">'+
- lab('🔊 आवाज़',sel('voice',[['kokoro','Kokoro'],['madhur','Madhur']]))+
+ lab('🔊 आवाज़',sel('voice',[['kokoro+madhur','Kokoro + Madhur'],['kokoro','Kokoro'],['madhur','Madhur']]))+
  lab('🔒 YouTube Privacy',sel('privacy',[['unlisted','Unlisted'],['private','Private'],['public','Public'],['upload-nahi','Upload नहीं']]))+
  '</div></div>';
 }
