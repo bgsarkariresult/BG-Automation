@@ -356,3 +356,25 @@ input,select,textarea{max-width:100%}
   .run-item{gap:6px}
   .run-item .btn{padding:5px 6px}
 }
+
+/* ===== Progress bar (▓▓▓▓░░░░░░) ===== */
+.bgp{margin-top:6px}
+.bgp-bar{display:flex;align-items:center;gap:8px;font:600 .95rem/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1px}
+.bgp-bar b{font-family:Inter,"Noto Sans Devanagari",sans-serif;font-size:.8rem;letter-spacing:0;color:var(--tx)}
+.bgp-empty{color:#2a4470}
+.bgp-run .bgp-fill{color:var(--wa)}.bgp-ok .bgp-fill{color:var(--ok)}.bgp-fail .bgp-fill{color:var(--er)}
+.bgp-line{display:block;color:var(--mu);font-size:.7rem;margin-top:2px;white-space:normal!important}
+.bgp-mu{color:var(--mu)}
+.bgp-big .bgp-bar{font-size:1.6rem;letter-spacing:2px;gap:12px}
+.bgp-big .bgp-bar b{font-size:1.3rem}
+.bgp-track{height:7px;border-radius:6px;background:#132a50;overflow:hidden;margin-top:8px}
+.bgp-track div{height:100%;border-radius:6px;transition:width .6s ease;background:var(--wa)}
+.bgp-ok .bgp-track div{background:var(--ok)}.bgp-fail .bgp-track div{background:var(--er)}
+.bgp-now{margin-top:10px;padding:9px 12px;border-radius:11px;border:1px solid rgba(245,158,11,.3);background:rgba(245,158,11,.08);font-size:.85rem}
+.bgp-ok .bgp-now{border-color:rgba(34,197,94,.3);background:rgba(34,197,94,.08)}
+.bgp-fail .bgp-now{border-color:rgba(239,68,68,.35);background:rgba(239,68,68,.08)}
+.bgp-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.bgp-meta div{padding:8px 10px;border-radius:10px;background:rgba(43,111,255,.07);border:1px solid rgba(43,111,255,.2)}
+.bgp-meta small{display:block;color:var(--mu);font-size:.7rem}
+.bgp-meta b{font-size:.95rem}
+@media(max-width:520px){.bgp-big .bgp-bar{font-size:1.15rem;letter-spacing:1px}.bgp-meta b{font-size:.85rem}}

@@ -7,10 +7,10 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#3b5bff">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css?v=20261203-progress">
 </head>
 <body>
-<script src="app.js?v=20261127-count"></script>
+<script src="app.js?v=20261203-progress"></script>
 <script>
 const WORKER_URL='https://bg-runf.garhwalbhavesh2002.workers.dev/';
 const GH_EDIT_URL='https://github.com/bgsarkariresult/BG-Automation/edit/main/config.json';
@@ -255,20 +255,21 @@ function addProject(type){const name=type==='website'?'Website':'YouTube Channel
 function tg(s){const e=document.getElementById('rs_'+s);if(!e)return;e.hidden=!e.hidden;if(e.hidden)UI.open.delete(s);else UI.open.add(s);const b=e.parentElement.querySelector('[aria-controls="rs_'+s+'"]');if(b)b.setAttribute('aria-expanded',String(!e.hidden))}
 
 const TERM_STYLE='background:#071426;color:#dce8fa;border:1px solid #22354f;border-radius:12px;padding:14px;max-height:420px;overflow:auto;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere';
-function logSkeleton(){const b=document.getElementById('liveLogBody');if(!b)return;b.innerHTML='<div id="logStatus" class="li"></div><small id="logHint"></small><div class="log-terminal" id="logTerminal" style="'+TERM_STYLE+'"></div><div id="logSteps" style="margin-top:10px"></div><small id="logMsg"></small>'}
+function logSkeleton(){const b=document.getElementById('liveLogBody');if(!b)return;b.innerHTML='<div id="logStatus" class="li"></div><small id="logHint"></small><div id="logProgress" style="margin:10px 0 12px"></div><div class="log-terminal" id="logTerminal" style="'+TERM_STYLE+'"></div><div id="logSteps" style="margin-top:10px"></div><small id="logMsg"></small>'}
 function paintLogs(){
- const L=UI.log,S=L,title=document.getElementById('liveLogTitle'),cur=((LASTD&&LASTD.bots)||[]).find(x=>lc(x.repo)===lc(L.repo)&&lc(workflowFor(x))===lc(L.workflow));
+ const L=UI.log,S=L.state||{},title=document.getElementById('liveLogTitle'),cur=((LASTD&&LASTD.bots)||[]).find(x=>lc(x.repo)===lc(L.repo)&&lc(workflowFor(x))===lc(L.workflow));
  if(title)title.textContent='— '+(S.title||S.name||'');
  const stEl=document.getElementById('logStatus');if(stEl)stEl.innerHTML='<b>स्थिति</b>'+chip(cur?latestState(cur):'unknown');
  const h=document.getElementById('logHint');if(h)h.textContent=S.hint||'';
  const t=document.getElementById('logTerminal');if(t){const near=t.scrollHeight-t.scrollTop-t.clientHeight<40;t.textContent=S.term||'';if(near)t.scrollTop=t.scrollHeight}
+ const pg=document.getElementById('logProgress');if(pg)pg.innerHTML=S.progress||'';
  const steps=document.getElementById('logSteps');if(steps)steps.innerHTML=S.steps||'';
  const msg=document.getElementById('logMsg');if(msg)msg.textContent=S.msg||'';
 }
 function restoreLogs(){if(!UI.log.repo)return;const p=document.getElementById('liveLogPanel');if(!p)return;p.hidden=false;logSkeleton();paintLogs()}
 function showLiveLogs(s){
  const b=REG[s],L=UI.log,p=document.getElementById('liveLogPanel');if(!b||!p)return;
- clearTimeout(L.timer);L.token++;L.repo=b.repo;L.workflow=workflowFor(b);L.state={name:b.name,term:'⏳ GitHub Actions से असली logs लिए जा रहे हैं…',steps:'',msg:'',hint:'GitHub Actions से हर 5 सेकंड में refresh होता है।'};
+ clearTimeout(L.timer);L.token++;L.repo=b.repo;L.workflow=workflowFor(b);L.state={name:b.name,term:'⏳ GitHub Actions से असली logs लिए जा रहे हैं…',steps:'',progress:'',msg:'',hint:'GitHub Actions से हर 5 सेकंड में refresh होता है।'};
  p.hidden=false;logSkeleton();paintLogs();p.scrollIntoView({behavior:'smooth',block:'start'});pollLogs();
 }
 function closeLiveLogs(){const L=UI.log;clearTimeout(L.timer);L.token++;L.repo=null;const p=document.getElementById('liveLogPanel');if(p)p.hidden=true}
@@ -281,6 +282,7 @@ async function pollLogs(){
   L.state.term=lines.length?lines.join('\n'):'⏳ Raw log lines अभी GitHub से नहीं मिलीं। Status हर 5 सेकंड में refresh हो रहा है।';
   L.state.steps=jobs.map(j=>'<div class="li"><b>'+esc(j.name)+'</b>'+chip(j.conclusion||j.status||'queued')+'</div>'+
    (j.steps||[]).map(x=>{const icon=x.conclusion==='success'?'✓':x.conclusion==='failure'?'✕':x.status==='in_progress'?'⏳':'○';return '<div style="margin-left:12px;padding:7px 0;border-bottom:1px solid var(--line)"><div class="li"><span>'+icon+' '+esc(x.number||'')+'. '+esc(x.name)+'</span>'+chip(x.conclusion||x.status||'queued')+'</div></div>'}).join('')).join('');
+  L.state.progress=(typeof progressHTML==='function'&&jobs.length)?progressHTML(progressOf(jobs,data.run),true):'';
   L.state.msg=data.message||'';if(data.run)L.state.title=L.state.name+' · #'+data.run.id+' · '+(data.run.conclusion||data.run.status);
   if(data.run&&data.run.status==='completed')L.state.hint='✅ Run पूरा हो गया — auto-refresh बंद। नया run चलाने पर फिर 📋 Logs दबाएँ।';
   paintLogs();if(!(data.run&&data.run.status==='completed'))L.timer=setTimeout(pollLogs,5000);

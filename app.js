@@ -178,6 +178,80 @@
     if (sys) sys.textContent = (d.live_state === 'live' ? 'Cloudflare Live: ' : d.live_state === 'partial' ? 'Live API partial: ' : 'Dashboard sync: ') + (stamp ? new Date(stamp).toLocaleString('hi-IN') : '—');
   }
 
+  // ===== Progress bar (▓▓▓▓░░░░░░) — GitHub Actions jobs/steps से =====
+  const RUN_WORKER = 'https://bg-runf.garhwalbhavesh2002.workers.dev/';
+  function progressOf(jobs, run) {
+    jobs = Array.isArray(jobs) ? jobs : [];
+    const steps = [];
+    jobs.forEach((j) => (j.steps || []).forEach((x) => steps.push(x)));
+    const total = steps.length;
+    const done = steps.filter((x) => x.status === 'completed').length;
+    const BAD = ['failure','cancelled','timed_out'];
+    const failIdx = steps.findIndex((x) => BAD.includes(x.conclusion));
+    const runDone = !!(run && run.status === 'completed');
+    const runBad = runDone && run.conclusion && !['success','skipped','neutral'].includes(run.conclusion);
+    const allDone = jobs.length > 0 && jobs.every((j) => j.status === 'completed');
+    const ok = !runBad && failIdx < 0 && ((runDone && run.conclusion === 'success') || (total > 0 && done === total && allDone));
+    let curIdx = steps.findIndex((x) => x.status === 'in_progress');
+    if (curIdx < 0) curIdx = steps.findIndex((x) => x.status !== 'completed');
+    const state = (failIdx >= 0 || runBad) ? 'fail' : ok ? 'ok' : 'run';
+    const pct = ok ? 100 : total ? Math.round(done * 100 / total) : 0;
+    const starts = jobs.map((j) => Date.parse(j.started_at)).filter(Number.isFinite);
+    const start = Date.parse(run && (run.run_started_at || run.created_at)) || (starts.length ? Math.min(...starts) : NaN);
+    const ends = jobs.map((j) => Date.parse(j.completed_at)).filter(Number.isFinite);
+    const end = state === 'run' ? Date.now() : (ends.length ? Math.max(...ends) : Date.now());
+    return {
+      total, done, pct, state,
+      cur: curIdx >= 0 ? {no: curIdx + 1, name: steps[curIdx].name} : null,
+      fail: failIdx >= 0 ? {no: failIdx + 1, name: steps[failIdx].name} : null,
+      secs: Number.isFinite(start) ? Math.max(0, Math.round((end - start) / 1000)) : null
+    };
+  }
+  function durTxt(s) {
+    if (s == null) return '—';
+    const m = Math.floor(s / 60), x = s % 60;
+    return m >= 60 ? Math.floor(m / 60) + 'h ' + (m % 60) + 'm' : m + 'm ' + String(x).padStart(2, '0') + 's';
+  }
+  function progressHTML(p, big) {
+    if (!p) return '';
+    const n = p.state === 'ok' ? 10 : Math.min(10, Math.floor(p.pct / 10));
+    const bar = '<span class="bgp-fill">' + '▓'.repeat(n) + '</span><span class="bgp-empty">' + '░'.repeat(10 - n) + '</span>';
+    let line;
+    if (p.state === 'ok') line = '✓ ' + p.total + '/' + p.total + ' steps पूरे' + (p.secs != null ? ' · ' + durTxt(p.secs) + ' में' : '');
+    else if (p.state === 'fail') line = '✕ ' + (p.fail ? 'Step ' + p.fail.no + '/' + p.total + ' पर रुका · ' + esc(p.fail.name) : 'Run फेल हुआ');
+    else if (!p.total) line = '⏳ Job शुरू होने का इंतज़ार…';
+    else line = '⏳ ' + (big ? '<b>अभी:</b> ' : '') + esc(p.cur ? p.cur.name : 'चल रहा है') + ' <span class="bgp-mu">(Step ' + (p.cur ? p.cur.no : p.done) + '/' + p.total + ')</span>';
+    if (!big) return '<div class="bgp bgp-' + p.state + '"><div class="bgp-bar">' + bar + '<b>' + p.pct + '%</b></div><small class="bgp-line">' + line + '</small></div>';
+    return '<div class="bgp bgp-big bgp-' + p.state + '"><div class="bgp-bar">' + bar + '<b>' + p.pct + '%</b></div>' +
+      '<div class="bgp-track"><div style="width:' + p.pct + '%"></div></div>' +
+      '<div class="bgp-now">' + line + '</div>' +
+      '<div class="bgp-meta"><div><small>पूरे हुए</small><b>' + p.done + ' steps</b></div><div><small>बाकी</small><b>' + Math.max(0, p.total - p.done) + ' steps</b></div><div><small>समय बीता</small><b>' + durTxt(p.secs) + '</b></div></div></div>';
+  }
+  const PROG = {cache: new Map(), timer: 0, bots: []};
+  const progKey = (b) => (String(b.repo || '') + '|' + String(b.workflow || '')).toLowerCase();
+  async function fetchProgress(b) {
+    const body = {action:'logs', repo:b.repo, workflow:b.workflow || ''};
+    try { const pin = localStorage.getItem('bg_pin'); if (pin) body.pin = pin; } catch (_) {}
+    const r = await fetch(RUN_WORKER, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    const d = await r.json();
+    if (!d || !d.ok) throw new Error(d && d.error || 'logs error');
+    return progressOf(d.jobs, d.run);
+  }
+  function paintProgressSlots() {
+    document.querySelectorAll('.bgp-slot').forEach((el) => { el.innerHTML = progressHTML(PROG.cache.get(el.dataset.k), false); });
+  }
+  async function pollProgress() {
+    clearTimeout(PROG.timer);
+    if (!PROG.bots.length) return;
+    if (!document.hidden) {
+      await Promise.all(PROG.bots.slice(0, 6).map(async (b) => {
+        try { PROG.cache.set(progKey(b), await fetchProgress(b)); } catch (_) {}
+      }));
+    }
+    paintProgressSlots();
+    PROG.timer = setTimeout(pollProgress, 10000);
+  }
+
   function render(d) {
     const channels = Array.isArray(d.channels) ? d.channels : [];
     const sites = Array.isArray(d.websites) ? d.websites : (Array.isArray(d.sites) ? d.sites : []);
@@ -226,7 +300,7 @@
       const s = String(b.status || (b.runs || [])[0]?.s || 'in_progress');
       const label = s === 'queued' ? '🟡 Queued' : '🔵 Running';
       return '<div class="tg-row"><div class="tg-av">⚙</div><div class="tg-info"><b>' + esc(b.name || b.repo || 'Automation') +
-        '</b><small>' + esc(label) + ' · ' + esc((b.runs || [])[0]?.n || 'Automation task') + '</small></div><span class="tg-time">' + ago((b.runs || [])[0]?.t) + '</span></div>';
+        '</b><small>' + esc(label) + ' · ' + esc((b.runs || [])[0]?.n || 'Automation task') + '</small><div class="bgp-slot" data-k="' + esc(progKey(b)) + '"></div></div><span class="tg-time">' + ago((b.runs || [])[0]?.t) + '</span></div>';
     }).join('') || '<small class="mu">अभी कोई automation नहीं चल रहा है।</small>';
 
     $('#main').innerHTML =
@@ -253,6 +327,9 @@
       '<div class="footer"><div><b style="color:var(--ac2)">BG</b> Automation · AI + Automation | Grow Together</div><div class="status-ok">' +
       (d.live_state === 'live' ? '● Systems Operational' : '● Dashboard Online') + '</div></div>';
 
+    PROG.bots = runningBots.filter((b) => b.repo);
+    paintProgressSlots();
+    pollProgress();
     paintStatus(d);
     loadTrends();
   }
@@ -413,7 +490,7 @@
   }
 
   // Expose shared functions for the inline scripts in the sub-pages.
-  Object.assign(window,{$,boot,fmt,dayOf,TD,at,st,chip,stats,okRun,esc,ago,time});
+  Object.assign(window,{$,boot,fmt,dayOf,TD,at,st,chip,stats,okRun,esc,ago,time,progressOf,progressHTML});
 
   const current = location.pathname.split('/').pop() || 'index.html';
   if (current === 'index.html') {
