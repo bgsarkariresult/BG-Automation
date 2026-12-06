@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T17:02:45Z",
-  "checked_at": "2026-12-06T17:02:45Z",
+  "updated": "2026-12-06T23:16:08Z",
+  "checked_at": "2026-12-06T23:16:08Z",
   "refresh_interval_seconds": 300,
   "source": "GitHub Actions API",
   "channels": [
@@ -14,8 +14,8 @@
       "id": "UCosaFY8El412UGzlyT6LA5Q",
       "icon": "https://yt3.ggpht.com/pE3Dkzblbc40LN8E76ryLosJ8h9Qh71h1wOUHKec5MPBPlwP-mhYMZo4zZhSwtQ8N6AJVW17lA=s88-c-k-c0x00ffffff-no-rj",
       "subs": "5",
-      "views": "8684",
-      "videos": "135",
+      "views": "8702",
+      "videos": "136",
       "latest": [
         {
           "title": "10 कमाल के Useful Gadgets जो आपकी ज़िंदगी आसान बना देंगे! 😱 | BG Craters",
@@ -27,13 +27,13 @@
           "title": "Best Deal on Usha 2 Rod Quartz Heater! #deals #product #Shorts",
           "id": "qTKp5RZ1Zoc",
           "date": "2026-12-06",
-          "views": "6"
+          "views": "7"
         },
         {
           "title": "Best Deal on DREAME L50 Ultra CE Robot Vacuum and Mop! #deals #tVacuumandMopHomeKitchen #Shorts",
           "id": "JWp_FbLJEyY",
           "date": "2026-12-05",
-          "views": "16"
+          "views": "17"
         },
         {
           "title": "🔥 Apple iPhone 17 (256 GB) Review 2026: मत खरीदो जब तक ये सच ना जान लो! | Real Test",
@@ -348,6 +348,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 47680568039,
+          "number": 692,
+          "s": "success",
+          "t": "2026-12-06T17:40:57Z",
+          "started": "2026-12-06T17:40:44Z",
+          "created": "2026-12-06T17:40:44Z",
+          "d": 13,
+          "e": "schedule",
+          "n": "SG News18 - Auto Video Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47680568039"
+        },
         {
           "id": 47653109385,
           "number": 691,
@@ -1733,32 +1747,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/44882911028"
-        },
-        {
-          "id": 44882290231,
-          "number": 592,
-          "s": "success",
-          "t": "2026-11-21T08:04:59Z",
-          "started": "2026-11-21T07:53:12Z",
-          "created": "2026-11-21T07:53:12Z",
-          "d": 707,
-          "e": "workflow_dispatch",
-          "n": "SG News18 - Auto Video Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/44882290231"
         }
       ],
-      "time": "2026-12-06T13:20:41Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47653109385",
-      "last_run_id": 47653109385,
-      "run_number": 691,
+      "time": "2026-12-06T17:40:57Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47680568039",
+      "last_run_id": 47680568039,
+      "run_number": 692,
       "branch": "main",
-      "event": "workflow_dispatch",
+      "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47653109385",
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47680568039",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T17:05:00Z"
+      "next": "2026-12-06T23:20:00Z"
     },
     {
       "name": "TechGlow India",
@@ -1770,6 +1770,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 47687734393,
+          "number": 431,
+          "s": "success",
+          "t": "2026-12-06T18:50:54Z",
+          "started": "2026-12-06T18:50:44Z",
+          "created": "2026-12-06T18:50:44Z",
+          "d": 10,
+          "e": "schedule",
+          "n": "TechGlow India - Tech Review Auto Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47687734393"
+        },
         {
           "id": 47648337040,
           "number": 430,
@@ -3155,32 +3169,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/43667714076"
-        },
-        {
-          "id": 43650582833,
-          "number": 331,
-          "s": "success",
-          "t": "2026-11-14T22:55:31Z",
-          "started": "2026-11-14T22:55:19Z",
-          "created": "2026-11-14T22:55:19Z",
-          "d": 12,
-          "e": "schedule",
-          "n": "TechGlow India - Tech Review Auto Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/43650582833"
         }
       ],
-      "time": "2026-12-06T12:31:52Z",
-      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47648337040",
-      "last_run_id": 47648337040,
-      "run_number": 430,
+      "time": "2026-12-06T18:50:54Z",
+      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47687734393",
+      "last_run_id": 47687734393,
+      "run_number": 431,
       "branch": "main",
-      "event": "workflow_dispatch",
+      "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47648337040",
+      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47687734393",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T17:05:00Z"
+      "next": "2026-12-06T23:20:00Z"
     },
     {
       "name": "BK GrowUp",
@@ -9387,7 +9387,7 @@
       "actor": "bgtechlab",
       "html_url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/47660957284",
       "cron": "17 17,19,21 * * *",
-      "next": "2026-12-06T17:17:00Z"
+      "next": "2026-12-07T17:17:00Z"
     },
     {
       "name": "BG Reels Bot",
@@ -9399,6 +9399,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 47704123957,
+          "number": 399,
+          "s": "success",
+          "t": "2026-12-06T21:29:07Z",
+          "started": "2026-12-06T21:28:37Z",
+          "created": "2026-12-06T21:28:37Z",
+          "d": 30,
+          "e": "schedule",
+          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47704123957"
+        },
         {
           "id": 47655956337,
           "number": 398,
@@ -10784,32 +10798,18 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/43355575821"
-        },
-        {
-          "id": 43322401809,
-          "number": 299,
-          "s": "success",
-          "t": "2026-11-12T22:43:03Z",
-          "started": "2026-11-12T22:42:40Z",
-          "created": "2026-11-12T22:42:40Z",
-          "d": 23,
-          "e": "schedule",
-          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/43322401809"
         }
       ],
-      "time": "2026-12-06T13:36:45Z",
-      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47655956337",
-      "last_run_id": 47655956337,
-      "run_number": 398,
+      "time": "2026-12-06T21:29:07Z",
+      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47704123957",
+      "last_run_id": 47704123957,
+      "run_number": 399,
       "branch": "main",
       "event": "schedule",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47655956337",
+      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47704123957",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T17:05:00Z"
+      "next": "2026-12-06T23:20:00Z"
     },
     {
       "name": "Job Page Auto Publisher",
