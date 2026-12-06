@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T06:35:29Z",
-  "checked_at": "2026-12-06T06:35:29Z",
+  "updated": "2026-12-06T08:05:25Z",
+  "checked_at": "2026-12-06T08:05:25Z",
   "refresh_interval_seconds": 300,
   "source": "GitHub Actions API",
   "channels": [
@@ -18,16 +18,22 @@
       "videos": "135",
       "latest": [
         {
+          "title": "10 कमाल के Useful Gadgets जो आपकी ज़िंदगी आसान बना देंगे! 😱 | BG Craters",
+          "id": "mbr_x2CvUHU",
+          "date": "2026-12-06",
+          "views": "2"
+        },
+        {
           "title": "Best Deal on Usha 2 Rod Quartz Heater! #deals #product #Shorts",
           "id": "qTKp5RZ1Zoc",
           "date": "2026-12-06",
-          "views": "2"
+          "views": "4"
         },
         {
           "title": "Best Deal on DREAME L50 Ultra CE Robot Vacuum and Mop! #deals #tVacuumandMopHomeKitchen #Shorts",
           "id": "JWp_FbLJEyY",
           "date": "2026-12-05",
-          "views": "7"
+          "views": "6"
         },
         {
           "title": "🔥 Apple iPhone 17 (256 GB) Review 2026: मत खरीदो जब तक ये सच ना जान लो! | Real Test",
@@ -38,12 +44,6 @@
         {
           "title": "🔥 6300mAh Battery पर 5G Missing?! realme NARZO 80 Lite 4G Real Truth | Don't Buy Before Watching!",
           "id": "SY1A7sk8oHs",
-          "date": "2026-12-03",
-          "views": "0"
-        },
-        {
-          "title": "क्या AI हमारे नियंत्रण से बाहर हो रही है? जानिए विशेषज्ञों की चेतावनी!",
-          "id": "gvccdX4jW-M",
           "date": "2026-12-03",
           "views": "0"
         }
@@ -346,16 +346,16 @@
       "tag": "News & Jobs",
       "cost": "",
       "kind": "video",
-      "status": "in_progress",
+      "status": "cancelled",
       "runs": [
         {
           "id": 47595305723,
           "number": 689,
-          "s": "in_progress",
-          "t": "2026-12-06T01:52:40Z",
+          "s": "cancelled",
+          "t": "2026-12-06T07:52:53Z",
           "started": "2026-12-06T01:52:28Z",
           "created": "2026-12-06T01:52:28Z",
-          "d": 12,
+          "d": 21625,
           "e": "workflow_dispatch",
           "n": "SG News18 - Auto Video Bot",
           "branch": "main",
@@ -1749,7 +1749,7 @@
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/44879722416"
         }
       ],
-      "time": "2026-12-06T01:52:40Z",
+      "time": "2026-12-06T07:52:53Z",
       "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47595305723",
       "last_run_id": 47595305723,
       "run_number": 689,
@@ -1758,7 +1758,7 @@
       "actor": "bgsarkariresult",
       "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47595305723",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T06:40:00Z"
+      "next": "2026-12-06T08:10:00Z"
     },
     {
       "name": "TechGlow India",
@@ -3180,7 +3180,7 @@
       "actor": "bgsarkariresult",
       "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47597266489",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T06:40:00Z"
+      "next": "2026-12-06T08:10:00Z"
     },
     {
       "name": "BK GrowUp",
@@ -10808,7 +10808,7 @@
       "actor": "bgtechlab",
       "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47607205705",
       "cron": "*/5 * * * *",
-      "next": "2026-12-06T06:40:00Z"
+      "next": "2026-12-06T08:10:00Z"
     },
     {
       "name": "Job Page Auto Publisher",
@@ -13661,13 +13661,69 @@
       "status": "in_progress",
       "runs": [
         {
+          "id": 47625974265,
+          "number": 372,
+          "s": "in_progress",
+          "t": "2026-12-06T08:04:27Z",
+          "started": "2026-12-06T08:04:24Z",
+          "created": "2026-12-06T08:04:24Z",
+          "d": 3,
+          "e": "workflow_dispatch",
+          "n": "News Blog Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47625974265"
+        },
+        {
+          "id": 47621064914,
+          "number": 371,
+          "s": "failure",
+          "t": "2026-12-06T07:08:34Z",
+          "started": "2026-12-06T07:04:57Z",
+          "created": "2026-12-06T07:04:57Z",
+          "d": 217,
+          "e": "workflow_dispatch",
+          "n": "News Blog Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47621064914"
+        },
+        {
+          "id": 47620572748,
+          "number": 370,
+          "s": "success",
+          "t": "2026-12-06T07:02:56Z",
+          "started": "2026-12-06T06:59:10Z",
+          "created": "2026-12-06T06:59:10Z",
+          "d": 226,
+          "e": "workflow_dispatch",
+          "n": "News Blog Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47620572748"
+        },
+        {
+          "id": 47619846079,
+          "number": 369,
+          "s": "failure",
+          "t": "2026-12-06T06:50:12Z",
+          "started": "2026-12-06T06:49:44Z",
+          "created": "2026-12-06T06:49:44Z",
+          "d": 28,
+          "e": "workflow_dispatch",
+          "n": "News Blog Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47619846079"
+        },
+        {
           "id": 47618536774,
           "number": 368,
-          "s": "in_progress",
-          "t": "2026-12-06T06:33:56Z",
-          "started": "2026-12-06T06:33:52Z",
+          "s": "failure",
+          "t": "2026-12-06T06:47:10Z",
+          "started": "2026-12-06T06:43:31Z",
           "created": "2026-12-06T06:33:52Z",
-          "d": 4,
+          "d": 219,
           "e": "workflow_dispatch",
           "n": "News Blog Auto Publisher",
           "branch": "main",
@@ -15003,72 +15059,24 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43616847852"
-        },
-        {
-          "id": 43260643376,
-          "number": 272,
-          "s": "success",
-          "t": "2026-11-12T16:38:56Z",
-          "started": "2026-11-12T16:37:11Z",
-          "created": "2026-11-12T16:37:11Z",
-          "d": 105,
-          "e": "workflow_dispatch",
-          "n": "News Blog Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43260643376"
-        },
-        {
-          "id": 43237876280,
-          "number": 271,
-          "s": "success",
-          "t": "2026-11-12T14:31:53Z",
-          "started": "2026-11-12T14:30:24Z",
-          "created": "2026-11-12T14:30:24Z",
-          "d": 89,
-          "e": "workflow_dispatch",
-          "n": "News Blog Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43237876280"
-        },
-        {
-          "id": 43237851303,
-          "number": 270,
-          "s": "success",
-          "t": "2026-11-12T14:31:41Z",
-          "started": "2026-11-12T14:30:17Z",
-          "created": "2026-11-12T14:30:17Z",
-          "d": 84,
-          "e": "workflow_dispatch",
-          "n": "News Blog Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43237851303"
-        },
-        {
-          "id": 43141616507,
-          "number": 269,
-          "s": "success",
-          "t": "2026-11-12T02:29:25Z",
-          "started": "2026-11-12T02:28:06Z",
-          "created": "2026-11-12T02:28:06Z",
-          "d": 79,
-          "e": "workflow_dispatch",
-          "n": "News Blog Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43141616507"
         }
       ],
-      "time": "2026-12-06T06:33:56Z",
-      "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47618536774",
-      "last_run_id": 47618536774,
-      "run_number": 368,
+      "time": "2026-12-06T08:04:27Z",
+      "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47625974265",
+      "last_run_id": 47625974265,
+      "run_number": 372,
       "branch": "main",
       "event": "workflow_dispatch",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47618536774"
+      "html_url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47625974265",
+      "failed": {
+        "job": "publish",
+        "step": "News article banao aur site repo me publish karo",
+        "message": "Workflow step failed: News article banao aur site repo me publish karo",
+        "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47621064914",
+        "t": "2026-12-06T07:08:34Z",
+        "run_id": 47621064914
+      }
     },
     {
       "name": "SG News18 - Reels Maker",
@@ -18250,6 +18258,11 @@
       "url": "https://bgnewswab.github.io/sgnewswab/index.html",
       "articles": [
         {
+          "t": "भारत को श्रीलंका के खिलाफ 100वीं वनडे जीत दर्ज करने का मौका",
+          "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=410",
+          "d": "2026-12-06"
+        },
+        {
           "t": "जावेद अख्तर ने गौतम गंभीर से सुनील गावस्कर पर माफी मांगी",
           "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=409",
           "d": "2026-12-06"
@@ -18293,15 +18306,10 @@
           "t": "IND vs SL: भारत के खिलाफ वनडे और T20I सीरीज के लिए श्रीलंका टीम क",
           "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=401",
           "d": "2026-12-03"
-        },
-        {
-          "t": "भारतीय टीम को बड़ा झटका, चोटिल होने की वजह से श्रीलंका सीरीज से ब",
-          "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=400",
-          "d": "2026-12-03"
         }
       ],
       "days": {
-        "2026-12-06": 1,
+        "2026-12-06": 2,
         "2026-12-05": 4,
         "2026-12-04": 2,
         "2026-12-03": 3,
@@ -18328,7 +18336,7 @@
         "2026-11-11": 6,
         "2026-11-10": 4,
         "2026-11-09": 3,
-        "2026-11-08": 2
+        "2026-11-08": 1
       },
       "total": 100
     },
