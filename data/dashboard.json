@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T13:36:56Z",
-  "checked_at": "2026-12-07T13:36:56Z",
+  "updated": "2026-12-07T15:53:33Z",
+  "checked_at": "2026-12-07T15:53:33Z",
   "refresh_interval_seconds": 300,
   "source": "GitHub Actions API",
   "channels": [
@@ -39,7 +39,7 @@
           "title": "🔥 Apple iPhone 17 (256 GB) Review 2026: मत खरीदो जब तक ये सच ना जान लो! | Real Test",
           "id": "8EPTbbP-0dk",
           "date": "2026-12-05",
-          "views": "2"
+          "views": "3"
         },
         {
           "title": "🔥 6300mAh Battery पर 5G Missing?! realme NARZO 80 Lite 4G Real Truth | Don't Buy Before Watching!",
@@ -370,6 +370,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 47833236860,
+          "number": 696,
+          "s": "success",
+          "t": "2026-12-07T13:55:40Z",
+          "started": "2026-12-07T13:41:05Z",
+          "created": "2026-12-07T13:41:05Z",
+          "d": 875,
+          "e": "workflow_dispatch",
+          "n": "SG News18 - Auto Video Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833236860"
+        },
         {
           "id": 47750583371,
           "number": 695,
@@ -1755,32 +1769,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/44980183171"
-        },
-        {
-          "id": 44970287908,
-          "number": 596,
-          "s": "success",
-          "t": "2026-11-22T01:12:02Z",
-          "started": "2026-11-22T01:11:43Z",
-          "created": "2026-11-22T01:11:43Z",
-          "d": 19,
-          "e": "schedule",
-          "n": "SG News18 - Auto Video Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/44970287908"
         }
       ],
-      "time": "2026-12-07T04:37:46Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47750583371",
-      "last_run_id": 47750583371,
-      "run_number": 695,
+      "time": "2026-12-07T13:55:40Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833236860",
+      "last_run_id": 47833236860,
+      "run_number": 696,
       "branch": "main",
-      "event": "schedule",
+      "event": "workflow_dispatch",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47750583371",
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833236860",
       "cron": "*/5 * * * *",
-      "next": "2026-12-07T13:40:00Z"
+      "next": "2026-12-07T15:55:00Z"
     },
     {
       "name": "TechGlow India",
@@ -3202,7 +3202,7 @@
       "actor": "bgsarkariresult",
       "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47786068730",
       "cron": "*/5 * * * *",
-      "next": "2026-12-07T13:40:00Z"
+      "next": "2026-12-07T15:55:00Z"
     },
     {
       "name": "BK GrowUp",
@@ -10831,7 +10831,7 @@
       "actor": "bgtechlab",
       "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47817561776",
       "cron": "*/5 * * * *",
-      "next": "2026-12-07T13:40:00Z"
+      "next": "2026-12-07T15:55:00Z"
     },
     {
       "name": "Job Page Auto Publisher",
@@ -13681,16 +13681,16 @@
       "tag": "Website",
       "cost": "",
       "kind": "other",
-      "status": "in_progress",
+      "status": "failure",
       "runs": [
         {
           "id": 47831543679,
           "number": 375,
-          "s": "in_progress",
-          "t": "2026-12-07T13:31:50Z",
+          "s": "failure",
+          "t": "2026-12-07T13:51:10Z",
           "started": "2026-12-07T13:31:46Z",
           "created": "2026-12-07T13:31:46Z",
-          "d": 4,
+          "d": 1164,
           "e": "workflow_dispatch",
           "n": "News Blog Auto Publisher",
           "branch": "main",
@@ -15084,7 +15084,7 @@
           "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/43706654463"
         }
       ],
-      "time": "2026-12-07T13:31:50Z",
+      "time": "2026-12-07T13:51:10Z",
       "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47831543679",
       "last_run_id": 47831543679,
       "run_number": 375,
@@ -15096,9 +15096,9 @@
         "job": "publish",
         "step": "News article banao aur site repo me publish karo",
         "message": "Workflow step failed: News article banao aur site repo me publish karo",
-        "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47827773666",
-        "t": "2026-12-07T13:31:49Z",
-        "run_id": 47827773666
+        "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/47831543679",
+        "t": "2026-12-07T13:51:10Z",
+        "run_id": 47831543679
       }
     },
     {
@@ -15109,8 +15109,22 @@
       "tag": "Reels / Shorts",
       "cost": "",
       "kind": "video",
-      "status": "success",
+      "status": "failure",
       "runs": [
+        {
+          "id": 47833260583,
+          "number": 247,
+          "s": "failure",
+          "t": "2026-12-07T13:43:13Z",
+          "started": "2026-12-07T13:41:14Z",
+          "created": "2026-12-07T13:41:14Z",
+          "d": 119,
+          "e": "workflow_dispatch",
+          "n": "SG News18 - Reels Maker",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833260583"
+        },
         {
           "id": 47729756235,
           "number": 246,
@@ -16496,30 +16510,24 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/43790843316"
-        },
-        {
-          "id": 43708015037,
-          "number": 147,
-          "s": "success",
-          "t": "2026-11-15T11:20:41Z",
-          "started": "2026-11-15T11:15:12Z",
-          "created": "2026-11-15T11:15:12Z",
-          "d": 329,
-          "e": "workflow_dispatch",
-          "n": "SG News18 - Reels Maker",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/43708015037"
         }
       ],
-      "time": "2026-12-07T01:38:31Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47729756235",
-      "last_run_id": 47729756235,
-      "run_number": 246,
+      "time": "2026-12-07T13:43:13Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833260583",
+      "last_run_id": 47833260583,
+      "run_number": 247,
       "branch": "main",
       "event": "workflow_dispatch",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47729756235"
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833260583",
+      "failed": {
+        "job": "make-reel",
+        "step": "Make reel",
+        "message": "Workflow step failed: Make reel",
+        "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47833260583",
+        "t": "2026-12-07T13:43:13Z",
+        "run_id": 47833260583
+      }
     },
     {
       "name": "BG Podcast AI",
