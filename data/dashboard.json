@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T18:15:38Z",
-  "checked_at": "2026-12-23T18:15:38Z",
+  "updated": "2026-12-23T23:14:11Z",
+  "checked_at": "2026-12-23T23:14:11Z",
   "refresh_interval_seconds": 300,
   "source": "GitHub Actions API",
   "channels": [
@@ -33,7 +33,7 @@
           "title": "Best Deal on Sansui SRMQ800 Quartz Room Heater! #deals #product #Shorts",
           "id": "6i0IYre19oY",
           "date": "2026-12-23",
-          "views": "3"
+          "views": "6"
         },
         {
           "title": "मलाणा का रहस्य: भारत का वह अनोखा गांव जो खुद को सिकंदर का वंशज मानता है",
@@ -376,6 +376,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51451159084,
+          "number": 787,
+          "s": "success",
+          "t": "2026-12-23T22:16:35Z",
+          "started": "2026-12-23T22:16:15Z",
+          "created": "2026-12-23T22:16:15Z",
+          "d": 20,
+          "e": "schedule",
+          "n": "SG News18 - Auto Video Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51451159084"
+        },
         {
           "id": 51397942608,
           "number": 786,
@@ -1761,32 +1775,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47594324027"
-        },
-        {
-          "id": 47591889277,
-          "number": 687,
-          "s": "success",
-          "t": "2026-12-06T01:12:58Z",
-          "started": "2026-12-06T01:12:47Z",
-          "created": "2026-12-06T01:12:47Z",
-          "d": 11,
-          "e": "schedule",
-          "n": "SG News18 - Auto Video Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47591889277"
         }
       ],
-      "time": "2026-12-23T17:44:53Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51397942608",
-      "last_run_id": 51397942608,
-      "run_number": 786,
+      "time": "2026-12-23T22:16:35Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51451159084",
+      "last_run_id": 51451159084,
+      "run_number": 787,
       "branch": "main",
       "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51397942608",
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51451159084",
       "cron": "*/5 * * * *",
-      "next": "2026-12-23T18:20:00Z"
+      "next": "2026-12-23T23:15:00Z"
     },
     {
       "name": "TechGlow India",
@@ -1798,6 +1798,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51444060263,
+          "number": 516,
+          "s": "success",
+          "t": "2026-12-23T21:38:09Z",
+          "started": "2026-12-23T21:37:54Z",
+          "created": "2026-12-23T21:37:54Z",
+          "d": 15,
+          "e": "schedule",
+          "n": "TechGlow India - Tech Review Auto Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51444060263"
+        },
         {
           "id": 51385441072,
           "number": 515,
@@ -3183,32 +3197,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47075198678"
-        },
-        {
-          "id": 46911227216,
-          "number": 416,
-          "s": "failure",
-          "t": "2026-12-02T15:29:11Z",
-          "started": "2026-12-02T15:09:55Z",
-          "created": "2026-12-02T15:09:55Z",
-          "d": 1156,
-          "e": "workflow_dispatch",
-          "n": "TechGlow India - Tech Review Auto Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/46911227216"
         }
       ],
-      "time": "2026-12-23T16:45:19Z",
-      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51385441072",
-      "last_run_id": 51385441072,
-      "run_number": 515,
+      "time": "2026-12-23T21:38:09Z",
+      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51444060263",
+      "last_run_id": 51444060263,
+      "run_number": 516,
       "branch": "main",
       "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51385441072",
+      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51444060263",
       "cron": "*/5 * * * *",
-      "next": "2026-12-23T18:20:00Z"
+      "next": "2026-12-23T23:15:00Z"
     },
     {
       "name": "BK GrowUp",
@@ -4641,6 +4641,48 @@
       "status": "success",
       "runs": [
         {
+          "id": 51413840592,
+          "number": 705,
+          "s": "success",
+          "t": "2026-12-23T19:03:19Z",
+          "started": "2026-12-23T19:02:43Z",
+          "created": "2026-12-23T19:02:43Z",
+          "d": 36,
+          "e": "push",
+          "n": "Update sitemap for https://bgsarkariresult.github.io/bgsarkariresult/…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51413840592"
+        },
+        {
+          "id": 51413831000,
+          "number": 704,
+          "s": "cancelled",
+          "t": "2026-12-23T19:02:44Z",
+          "started": "2026-12-23T19:02:41Z",
+          "created": "2026-12-23T19:02:41Z",
+          "d": 3,
+          "e": "push",
+          "n": "Update jobs.json for rrc-southern-railway-gdce-recruitment-2026-apply…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51413831000"
+        },
+        {
+          "id": 51413821596,
+          "number": 703,
+          "s": "failure",
+          "t": "2026-12-23T19:02:55Z",
+          "started": "2026-12-23T19:02:38Z",
+          "created": "2026-12-23T19:02:38Z",
+          "d": 17,
+          "e": "push",
+          "n": "Add/Update page: rrc-southern-railway-gdce-recruitment-2026-apply-onl…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51413821596"
+        },
+        {
           "id": 51344590853,
           "number": 702,
           "s": "success",
@@ -5997,58 +6039,16 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50194262743"
-        },
-        {
-          "id": 50142149891,
-          "number": 605,
-          "s": "success",
-          "t": "2026-12-17T19:47:20Z",
-          "started": "2026-12-17T19:46:50Z",
-          "created": "2026-12-17T19:46:50Z",
-          "d": 30,
-          "e": "push",
-          "n": "Update sitemap for https://bgsarkariresult.github.io/bgsarkariresult/…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50142149891"
-        },
-        {
-          "id": 50142145177,
-          "number": 604,
-          "s": "cancelled",
-          "t": "2026-12-17T19:46:51Z",
-          "started": "2026-12-17T19:46:49Z",
-          "created": "2026-12-17T19:46:49Z",
-          "d": 2,
-          "e": "push",
-          "n": "Update jobs.json for ibps-clerk-prelims-result-2026-out-today-at-ibps…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50142145177"
-        },
-        {
-          "id": 50142138094,
-          "number": 603,
-          "s": "success",
-          "t": "2026-12-17T19:47:03Z",
-          "started": "2026-12-17T19:46:46Z",
-          "created": "2026-12-17T19:46:46Z",
-          "d": 17,
-          "e": "push",
-          "n": "Add/Update page: ibps-clerk-prelims-result-2026-out-today-at-ibpsin-d…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50142138094"
         }
       ],
-      "time": "2026-12-23T13:32:23Z",
-      "url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51344590853",
-      "last_run_id": 51344590853,
-      "run_number": 702,
+      "time": "2026-12-23T19:03:19Z",
+      "url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51413840592",
+      "last_run_id": 51413840592,
+      "run_number": 705,
       "branch": "main",
       "event": "push",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51344590853"
+      "html_url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51413840592"
     },
     {
       "name": "YouTube Live Bot",
@@ -8003,8 +8003,22 @@
       "tag": "Trending Topics",
       "cost": "",
       "kind": "other",
-      "status": "success",
+      "status": "in_progress",
       "runs": [
+        {
+          "id": 51447470325,
+          "number": 181,
+          "s": "in_progress",
+          "t": "2026-12-23T21:56:31Z",
+          "started": "2026-12-23T21:56:23Z",
+          "created": "2026-12-23T21:56:23Z",
+          "d": 8,
+          "e": "schedule",
+          "n": "Daily Auto Trending Run",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51447470325"
+        },
         {
           "id": 51340470445,
           "number": 180,
@@ -9390,32 +9404,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45345078254"
-        },
-        {
-          "id": 45332445654,
-          "number": 81,
-          "s": "success",
-          "t": "2026-11-24T05:19:52Z",
-          "started": "2026-11-24T05:18:59Z",
-          "created": "2026-11-24T05:18:59Z",
-          "d": 53,
-          "e": "workflow_dispatch",
-          "n": "Daily Auto Trending Run",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45332445654"
         }
       ],
-      "time": "2026-12-23T13:12:13Z",
-      "url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51340470445",
-      "last_run_id": 51340470445,
-      "run_number": 180,
+      "time": "2026-12-23T21:56:31Z",
+      "url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51447470325",
+      "last_run_id": 51447470325,
+      "run_number": 181,
       "branch": "main",
-      "event": "workflow_dispatch",
+      "event": "schedule",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51340470445",
+      "html_url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51447470325",
       "cron": "17 17,19,21 * * *",
-      "next": "2026-12-23T19:17:00Z"
+      "next": "2026-12-24T17:17:00Z"
     },
     {
       "name": "BG Reels Bot",
@@ -9427,6 +9427,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51445851819,
+          "number": 480,
+          "s": "success",
+          "t": "2026-12-23T21:48:01Z",
+          "started": "2026-12-23T21:47:30Z",
+          "created": "2026-12-23T21:47:30Z",
+          "d": 31,
+          "e": "schedule",
+          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51445851819"
+        },
         {
           "id": 51387493443,
           "number": 479,
@@ -10812,32 +10826,18 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/46342808541"
-        },
-        {
-          "id": 46339027395,
-          "number": 380,
-          "s": "success",
-          "t": "2026-11-30T02:11:20Z",
-          "started": "2026-11-30T02:08:36Z",
-          "created": "2026-11-30T02:08:36Z",
-          "d": 164,
-          "e": "workflow_dispatch",
-          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/46339027395"
         }
       ],
-      "time": "2026-12-23T16:55:13Z",
-      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51387493443",
-      "last_run_id": 51387493443,
-      "run_number": 479,
+      "time": "2026-12-23T21:48:01Z",
+      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51445851819",
+      "last_run_id": 51445851819,
+      "run_number": 480,
       "branch": "main",
       "event": "schedule",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51387493443",
+      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51445851819",
       "cron": "*/5 * * * *",
-      "next": "2026-12-23T18:20:00Z"
+      "next": "2026-12-23T23:15:00Z"
     },
     {
       "name": "Job Page Auto Publisher",
@@ -18059,7 +18059,7 @@
       "actor": "bgsarkariresult",
       "html_url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51375755824",
       "cron": "17 21 * * *",
-      "next": "2026-12-23T21:17:00Z"
+      "next": "2026-12-24T21:17:00Z"
     },
     {
       "name": "Documentary",
@@ -18914,6 +18914,11 @@
       "url": "https://bgsarkariresult.github.io/bgsarkariresult/",
       "articles": [
         {
+          "t": "RRC Southern Railway GDCE Recruitment 2026 - Apply Online for 438 ALP, Technician, JE and Other Posts | Download Link & Details 2026 - BG Sarkari Result",
+          "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/rrc-southern-railway-gdce-recruitment-2026-apply-online-for-438-alp-technician-je-and-other-posts.html",
+          "d": "2026-12-23"
+        },
+        {
           "t": "RRB NTPC Graduate Final Scorecard 2026 Out - Download CEN 06/2025 CBAT and CBTST Scorecard | Download Link & Details 2026 - BG Sarkari Result",
           "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/rrb-ntpc-graduate-final-scorecard-2026-out-download-cen-062025-cbat-and-cbtst-scorecard.html",
           "d": "2026-12-23"
@@ -18957,15 +18962,10 @@
           "t": "IBPS Admit Card 2026 Out - Download Server Administrator, Assistant & Programming Assistant Call Letter | Download Link & Details 2026 - BG Sarkari Result",
           "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/ibps-admit-card-2026-out-download-server-administrator-assistant-programming-assistant-call-letter.html",
           "d": "2026-12-22"
-        },
-        {
-          "t": "RRB JE Result 04/2026 Out – Download Zone-Wise CBT 1 Merit List PDF and Cut Off | Download Link & Details 2026 - BG Sarkari Result",
-          "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/rrb-je-result-042026-out-download-zone-wise-cbt-1-merit-list-pdf-and-cut-off.html",
-          "d": "2026-12-21"
         }
       ],
       "days": {
-        "2026-12-23": 4,
+        "2026-12-23": 5,
         "2026-12-22": 5,
         "2026-12-21": 3,
         "2026-12-20": 4,
@@ -19061,7 +19061,7 @@
         "2026-08-27": 2,
         "2026-08-26": 7
       },
-      "total": 205
+      "total": 206
     },
     {
       "name": "SG News18",
