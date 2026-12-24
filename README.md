@@ -20,7 +20,7 @@ Hindi mobile-friendly dashboard for GitHub Actions automation, live workflow sta
 
 ## Title Doctor
 
-`youtube.html` में Title Doctor card है। यह हर repo की public `title_state.json` पढ़ता है (अभी SG-News18, Bk-growup- और TechGlow-India)। नया repo जोड़ने के लिए `TD_REPOS` में नाम लिखें। (जोड़ा: 2026-12-24)
+`youtube.html` में Title Doctor card है। यह हर repo की public `title_state.json` पढ़ता है (अभी पाँचों video repos)। नया repo जोड़ने के लिए `TD_REPOS` में नाम लिखें। (जोड़ा: 2026-12-24)
 
 ## Data flow
 
