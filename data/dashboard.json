@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T10:49:17Z",
-  "checked_at": "2026-12-24T10:49:17Z",
+  "updated": "2026-12-24T17:28:13Z",
+  "checked_at": "2026-12-24T17:28:13Z",
   "refresh_interval_seconds": 300,
   "source": "GitHub Actions API",
   "channels": [
@@ -14,9 +14,15 @@
       "id": "UCosaFY8El412UGzlyT6LA5Q",
       "icon": "https://yt3.ggpht.com/pE3Dkzblbc40LN8E76ryLosJ8h9Qh71h1wOUHKec5MPBPlwP-mhYMZo4zZhSwtQ8N6AJVW17lA=s88-c-k-c0x00ffffff-no-rj",
       "subs": "6",
-      "views": "9314",
-      "videos": "159",
+      "views": "9351",
+      "videos": "160",
       "latest": [
+        {
+          "title": "Best Deal on True Shop Electrothermal with Heating Gel Pad Electric Hot Water Bag! #deals #p #Shorts",
+          "id": "iUtwEmrFdvM",
+          "date": "2026-12-24",
+          "views": "0"
+        },
         {
           "title": "Best Deal on Comfort Solid Single Electric Blanket for  Heavy Winter! #deals #product #Shorts",
           "id": "UW5x4yu-Zog",
@@ -33,19 +39,13 @@
           "title": "Deal on V-Guard Zio 15 L Storage Water Geyser High Energy Efficiency #deals #product #Shorts",
           "id": "Fe6SjYL_qM4",
           "date": "2026-12-24",
-          "views": "6"
+          "views": "10"
         },
         {
           "title": "Deal on NOVA Submersible NIH 430-05 1500 W Immersion Heater Rod #deals #product #Shorts",
           "id": "pkKfyzB6ITA",
           "date": "2026-12-23",
-          "views": "2"
-        },
-        {
-          "title": "तंजौर का बृहदेश्वर मंदिर: बिना सीमेंट और नींव के 1000 साल से कैसे खड़ा है यह अजूबा?",
-          "id": "z_y8xJqoxjg",
-          "date": "2026-12-23",
-          "views": "0"
+          "views": "5"
         }
       ]
     },
@@ -376,6 +376,34 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51627788366,
+          "number": 793,
+          "s": "success",
+          "t": "2026-12-24T16:46:26Z",
+          "started": "2026-12-24T16:46:11Z",
+          "created": "2026-12-24T16:46:11Z",
+          "d": 15,
+          "e": "schedule",
+          "n": "SG News18 - Auto Video Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51627788366"
+        },
+        {
+          "id": 51598284579,
+          "number": 792,
+          "s": "success",
+          "t": "2026-12-24T13:58:41Z",
+          "started": "2026-12-24T13:49:43Z",
+          "created": "2026-12-24T13:49:43Z",
+          "d": 538,
+          "e": "workflow_dispatch",
+          "n": "SG News18 - Auto Video Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51598284579"
+        },
         {
           "id": 51555758775,
           "number": 791,
@@ -1747,46 +1775,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47729755704"
-        },
-        {
-          "id": 47717425557,
-          "number": 693,
-          "s": "success",
-          "t": "2026-12-06T23:38:45Z",
-          "started": "2026-12-06T23:38:34Z",
-          "created": "2026-12-06T23:38:34Z",
-          "d": 11,
-          "e": "schedule",
-          "n": "SG News18 - Auto Video Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47717425557"
-        },
-        {
-          "id": 47680568039,
-          "number": 692,
-          "s": "success",
-          "t": "2026-12-06T17:40:57Z",
-          "started": "2026-12-06T17:40:44Z",
-          "created": "2026-12-06T17:40:44Z",
-          "d": 13,
-          "e": "schedule",
-          "n": "SG News18 - Auto Video Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/47680568039"
         }
       ],
-      "time": "2026-12-24T09:29:12Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51555758775",
-      "last_run_id": 51555758775,
-      "run_number": 791,
+      "time": "2026-12-24T16:46:26Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51627788366",
+      "last_run_id": 51627788366,
+      "run_number": 793,
       "branch": "main",
       "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51555758775",
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51627788366",
       "cron": "*/5 * * * *",
-      "next": "2026-12-24T10:50:00Z"
+      "next": "2026-12-24T17:30:00Z"
     },
     {
       "name": "TechGlow India",
@@ -1798,6 +1798,34 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51617837864,
+          "number": 521,
+          "s": "success",
+          "t": "2026-12-24T15:46:14Z",
+          "started": "2026-12-24T15:45:58Z",
+          "created": "2026-12-24T15:45:58Z",
+          "d": 16,
+          "e": "schedule",
+          "n": "TechGlow India - Tech Review Auto Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51617837864"
+        },
+        {
+          "id": 51585353113,
+          "number": 520,
+          "s": "success",
+          "t": "2026-12-24T12:41:29Z",
+          "started": "2026-12-24T12:30:19Z",
+          "created": "2026-12-24T12:30:19Z",
+          "d": 670,
+          "e": "workflow_dispatch",
+          "n": "TechGlow India - Tech Review Auto Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51585353113"
+        },
         {
           "id": 51543940155,
           "number": 519,
@@ -3169,46 +3197,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47441254584"
-        },
-        {
-          "id": 47368945943,
-          "number": 421,
-          "s": "success",
-          "t": "2026-12-04T15:49:06Z",
-          "started": "2026-12-04T15:48:49Z",
-          "created": "2026-12-04T15:48:49Z",
-          "d": 17,
-          "e": "schedule",
-          "n": "TechGlow India - Tech Review Auto Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47368945943"
-        },
-        {
-          "id": 47334801398,
-          "number": 420,
-          "s": "success",
-          "t": "2026-12-04T12:44:34Z",
-          "started": "2026-12-04T12:30:03Z",
-          "created": "2026-12-04T12:30:03Z",
-          "d": 871,
-          "e": "workflow_dispatch",
-          "n": "TechGlow India - Tech Review Auto Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/47334801398"
         }
       ],
-      "time": "2026-12-24T08:17:58Z",
-      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51543940155",
-      "last_run_id": 51543940155,
-      "run_number": 519,
+      "time": "2026-12-24T15:46:14Z",
+      "url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51617837864",
+      "last_run_id": 51617837864,
+      "run_number": 521,
       "branch": "main",
       "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51543940155",
+      "html_url": "https://github.com/bgsarkariresult/TechGlow-India/actions/runs/51617837864",
       "cron": "*/5 * * * *",
-      "next": "2026-12-24T10:50:00Z"
+      "next": "2026-12-24T17:30:00Z"
     },
     {
       "name": "BK GrowUp",
@@ -3220,6 +3220,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51595425066,
+          "number": 183,
+          "s": "success",
+          "t": "2026-12-24T13:43:48Z",
+          "started": "2026-12-24T13:32:10Z",
+          "created": "2026-12-24T13:32:10Z",
+          "d": 698,
+          "e": "repository_dispatch",
+          "n": "run_job_bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51595425066"
+        },
         {
           "id": 51546312022,
           "number": 182,
@@ -4605,30 +4619,16 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/41951027396"
-        },
-        {
-          "id": 41948232660,
-          "number": 83,
-          "s": "success",
-          "t": "2026-11-05T01:35:06Z",
-          "started": "2026-11-05T01:23:49Z",
-          "created": "2026-11-05T01:23:49Z",
-          "d": 677,
-          "e": "workflow_dispatch",
-          "n": "Run Job Bot",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/41948232660"
         }
       ],
-      "time": "2026-12-24T08:44:37Z",
-      "url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51546312022",
-      "last_run_id": 51546312022,
-      "run_number": 182,
+      "time": "2026-12-24T13:43:48Z",
+      "url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51595425066",
+      "last_run_id": 51595425066,
+      "run_number": 183,
       "branch": "main",
       "event": "repository_dispatch",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51546312022"
+      "html_url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51595425066"
     },
     {
       "name": "BG Sarkari Result",
@@ -4640,6 +4640,48 @@
       "kind": "other",
       "status": "success",
       "runs": [
+        {
+          "id": 51595333246,
+          "number": 715,
+          "s": "success",
+          "t": "2026-12-24T13:32:30Z",
+          "started": "2026-12-24T13:31:36Z",
+          "created": "2026-12-24T13:31:36Z",
+          "d": 54,
+          "e": "push",
+          "n": "Update sitemap for https://bgsarkariresult.github.io/bgsarkariresult/…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51595333246"
+        },
+        {
+          "id": 51595329154,
+          "number": 714,
+          "s": "cancelled",
+          "t": "2026-12-24T13:31:37Z",
+          "started": "2026-12-24T13:31:34Z",
+          "created": "2026-12-24T13:31:34Z",
+          "d": 3,
+          "e": "push",
+          "n": "Update jobs.json for rrb-ntpc-ug-city-intimation-slip-2026-27-out-tod…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51595329154"
+        },
+        {
+          "id": 51595322264,
+          "number": 713,
+          "s": "success",
+          "t": "2026-12-24T13:32:10Z",
+          "started": "2026-12-24T13:31:32Z",
+          "created": "2026-12-24T13:31:32Z",
+          "d": 38,
+          "e": "push",
+          "n": "Add/Update page: rrb-ntpc-ug-city-intimation-slip-2026-27-out-today-c…",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51595322264"
+        },
         {
           "id": 51565542154,
           "number": 712,
@@ -5997,58 +6039,16 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50352769931"
-        },
-        {
-          "id": 50305659913,
-          "number": 615,
-          "s": "failure",
-          "t": "2026-12-18T13:32:30Z",
-          "started": "2026-12-18T13:31:42Z",
-          "created": "2026-12-18T13:31:42Z",
-          "d": 48,
-          "e": "push",
-          "n": "Update sitemap for https://bgsarkariresult.github.io/bgsarkariresult/…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50305659913"
-        },
-        {
-          "id": 50305654479,
-          "number": 614,
-          "s": "cancelled",
-          "t": "2026-12-18T13:31:44Z",
-          "started": "2026-12-18T13:31:40Z",
-          "created": "2026-12-18T13:31:40Z",
-          "d": 4,
-          "e": "push",
-          "n": "Update jobs.json for jkssb-constable-admit-card-2026-out-download-hal…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50305654479"
-        },
-        {
-          "id": 50305650515,
-          "number": 613,
-          "s": "success",
-          "t": "2026-12-18T13:32:00Z",
-          "started": "2026-12-18T13:31:39Z",
-          "created": "2026-12-18T13:31:39Z",
-          "d": 21,
-          "e": "push",
-          "n": "Add/Update page: jkssb-constable-admit-card-2026-out-download-hall-ti…",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/50305650515"
         }
       ],
-      "time": "2026-12-24T10:28:09Z",
-      "url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51565542154",
-      "last_run_id": 51565542154,
-      "run_number": 712,
+      "time": "2026-12-24T13:32:30Z",
+      "url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51595333246",
+      "last_run_id": 51595333246,
+      "run_number": 715,
       "branch": "main",
       "event": "push",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51565542154"
+      "html_url": "https://github.com/bgsarkariresult/bgsarkariresult/actions/runs/51595333246"
     },
     {
       "name": "YouTube Live Bot",
@@ -6585,6 +6585,20 @@
       "kind": "other",
       "status": "success",
       "runs": [
+        {
+          "id": 51585493803,
+          "number": 239,
+          "s": "success",
+          "t": "2026-12-24T12:31:50Z",
+          "started": "2026-12-24T12:31:07Z",
+          "created": "2026-12-24T12:31:07Z",
+          "d": 43,
+          "e": "dynamic",
+          "n": "pages build and deployment",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/bgtech/actions/runs/51585493803"
+        },
         {
           "id": 51550143966,
           "number": 238,
@@ -7970,30 +7984,16 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/bgtech/actions/runs/38196970337"
-        },
-        {
-          "id": 38145913784,
-          "number": 139,
-          "s": "success",
-          "t": "2026-10-11T14:08:08Z",
-          "started": "2026-10-11T14:07:33Z",
-          "created": "2026-10-11T14:07:33Z",
-          "d": 35,
-          "e": "dynamic",
-          "n": "pages build and deployment",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/bgtech/actions/runs/38145913784"
         }
       ],
-      "time": "2026-12-24T08:56:39Z",
-      "url": "https://github.com/bgtechlab/bgtech/actions/runs/51550143966",
-      "last_run_id": 51550143966,
-      "run_number": 238,
+      "time": "2026-12-24T12:31:50Z",
+      "url": "https://github.com/bgtechlab/bgtech/actions/runs/51585493803",
+      "last_run_id": 51585493803,
+      "run_number": 239,
       "branch": "main",
       "event": "dynamic",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/bgtech/actions/runs/51550143966"
+      "html_url": "https://github.com/bgtechlab/bgtech/actions/runs/51585493803"
     },
     {
       "name": "Trending Finder",
@@ -8005,6 +8005,48 @@
       "kind": "other",
       "status": "success",
       "runs": [
+        {
+          "id": 51585550520,
+          "number": 186,
+          "s": "success",
+          "t": "2026-12-24T12:31:39Z",
+          "started": "2026-12-24T12:31:27Z",
+          "created": "2026-12-24T12:31:27Z",
+          "d": 12,
+          "e": "schedule",
+          "n": "Daily Auto Trending Run",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51585550520"
+        },
+        {
+          "id": 51585349662,
+          "number": 185,
+          "s": "success",
+          "t": "2026-12-24T12:31:31Z",
+          "started": "2026-12-24T12:30:18Z",
+          "created": "2026-12-24T12:30:18Z",
+          "d": 73,
+          "e": "workflow_dispatch",
+          "n": "Daily Auto Trending Run",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51585349662"
+        },
+        {
+          "id": 51571062239,
+          "number": 184,
+          "s": "success",
+          "t": "2026-12-24T11:03:05Z",
+          "started": "2026-12-24T11:01:27Z",
+          "created": "2026-12-24T11:01:27Z",
+          "d": 98,
+          "e": "workflow_dispatch",
+          "n": "Daily Auto Trending Run",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51571062239"
+        },
         {
           "id": 51494139782,
           "number": 183,
@@ -9362,60 +9404,18 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45944966657"
-        },
-        {
-          "id": 45942785726,
-          "number": 86,
-          "s": "success",
-          "t": "2026-11-27T04:57:05Z",
-          "started": "2026-11-27T04:56:05Z",
-          "created": "2026-11-27T04:56:05Z",
-          "d": 60,
-          "e": "workflow_dispatch",
-          "n": "Daily Auto Trending Run",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45942785726"
-        },
-        {
-          "id": 45761247211,
-          "number": 85,
-          "s": "success",
-          "t": "2026-11-26T05:24:23Z",
-          "started": "2026-11-26T05:23:12Z",
-          "created": "2026-11-26T05:23:12Z",
-          "d": 71,
-          "e": "schedule",
-          "n": "Daily Auto Trending Run",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45761247211"
-        },
-        {
-          "id": 45554970885,
-          "number": 84,
-          "s": "success",
-          "t": "2026-11-25T05:39:23Z",
-          "started": "2026-11-25T05:38:24Z",
-          "created": "2026-11-25T05:38:24Z",
-          "d": 59,
-          "e": "schedule",
-          "n": "Daily Auto Trending Run",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/45554970885"
         }
       ],
-      "time": "2026-12-24T02:45:47Z",
-      "url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51494139782",
-      "last_run_id": 51494139782,
-      "run_number": 183,
+      "time": "2026-12-24T12:31:39Z",
+      "url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51585550520",
+      "last_run_id": 51585550520,
+      "run_number": 186,
       "branch": "main",
-      "event": "workflow_dispatch",
+      "event": "schedule",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51494139782",
+      "html_url": "https://github.com/bgtechlab/Trending-Topic-Finder/actions/runs/51585550520",
       "cron": "17 17,19,21 * * *",
-      "next": "2026-12-24T17:17:00Z"
+      "next": "2026-12-24T19:17:00Z"
     },
     {
       "name": "BG Reels Bot",
@@ -9427,6 +9427,34 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51619231999,
+          "number": 486,
+          "s": "success",
+          "t": "2026-12-24T15:55:12Z",
+          "started": "2026-12-24T15:54:26Z",
+          "created": "2026-12-24T15:54:26Z",
+          "d": 46,
+          "e": "schedule",
+          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51619231999"
+        },
+        {
+          "id": 51615195877,
+          "number": 485,
+          "s": "success",
+          "t": "2026-12-24T15:34:19Z",
+          "started": "2026-12-24T15:30:18Z",
+          "created": "2026-12-24T15:30:18Z",
+          "d": 241,
+          "e": "workflow_dispatch",
+          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51615195877"
+        },
         {
           "id": 51547097919,
           "number": 484,
@@ -10798,46 +10826,18 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/47168803075"
-        },
-        {
-          "id": 46921452054,
-          "number": 386,
-          "s": "success",
-          "t": "2026-12-02T16:00:28Z",
-          "started": "2026-12-02T16:00:07Z",
-          "created": "2026-12-02T16:00:07Z",
-          "d": 21,
-          "e": "schedule",
-          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/46921452054"
-        },
-        {
-          "id": 46911306837,
-          "number": 385,
-          "s": "success",
-          "t": "2026-12-02T15:21:58Z",
-          "started": "2026-12-02T15:10:17Z",
-          "created": "2026-12-02T15:10:17Z",
-          "d": 701,
-          "e": "workflow_dispatch",
-          "n": "BG Reels Bot - Multi-Platform Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/46911306837"
         }
       ],
-      "time": "2026-12-24T08:37:37Z",
-      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51547097919",
-      "last_run_id": 51547097919,
-      "run_number": 484,
+      "time": "2026-12-24T15:55:12Z",
+      "url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51619231999",
+      "last_run_id": 51619231999,
+      "run_number": 486,
       "branch": "main",
       "event": "schedule",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51547097919",
+      "html_url": "https://github.com/bgtechlab/BG-Reels-Bot/actions/runs/51619231999",
       "cron": "*/5 * * * *",
-      "next": "2026-12-24T10:50:00Z"
+      "next": "2026-12-24T17:30:00Z"
     },
     {
       "name": "Job Page Auto Publisher",
@@ -13706,6 +13706,20 @@
       "status": "success",
       "runs": [
         {
+          "id": 51597902928,
+          "number": 434,
+          "s": "success",
+          "t": "2026-12-24T13:48:34Z",
+          "started": "2026-12-24T13:47:19Z",
+          "created": "2026-12-24T13:47:19Z",
+          "d": 75,
+          "e": "workflow_dispatch",
+          "n": "News Blog Auto Publisher",
+          "branch": "main",
+          "actor": "bgtechlab",
+          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/51597902928"
+        },
+        {
           "id": 51536451984,
           "number": 433,
           "s": "success",
@@ -15090,30 +15104,16 @@
           "branch": "main",
           "actor": "bgtechlab",
           "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/45923372524"
-        },
-        {
-          "id": 45921143049,
-          "number": 334,
-          "s": "success",
-          "t": "2026-11-27T01:13:01Z",
-          "started": "2026-11-27T01:11:33Z",
-          "created": "2026-11-27T01:11:33Z",
-          "d": 88,
-          "e": "workflow_dispatch",
-          "n": "News Blog Auto Publisher",
-          "branch": "main",
-          "actor": "bgtechlab",
-          "u": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/45921143049"
         }
       ],
-      "time": "2026-12-24T07:31:52Z",
-      "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/51536451984",
-      "last_run_id": 51536451984,
-      "run_number": 433,
+      "time": "2026-12-24T13:48:34Z",
+      "url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/51597902928",
+      "last_run_id": 51597902928,
+      "run_number": 434,
       "branch": "main",
       "event": "workflow_dispatch",
       "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/51536451984"
+      "html_url": "https://github.com/bgtechlab/News-Blog-Auto-Publisher/actions/runs/51597902928"
     },
     {
       "name": "SG News18 - Reels Maker",
@@ -15125,6 +15125,20 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51598310072,
+          "number": 296,
+          "s": "success",
+          "t": "2026-12-24T13:53:55Z",
+          "started": "2026-12-24T13:49:53Z",
+          "created": "2026-12-24T13:49:53Z",
+          "d": 242,
+          "e": "workflow_dispatch",
+          "n": "SG News18 - Reels Maker",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51598310072"
+        },
         {
           "id": 51536106225,
           "number": 295,
@@ -16510,30 +16524,16 @@
           "branch": "main",
           "actor": "bgsarkariresult",
           "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/45398371074"
-        },
-        {
-          "id": 45189398111,
-          "number": 196,
-          "s": "success",
-          "t": "2026-11-23T14:04:03Z",
-          "started": "2026-11-23T13:59:23Z",
-          "created": "2026-11-23T13:59:23Z",
-          "d": 280,
-          "e": "workflow_dispatch",
-          "n": "SG News18 - Reels Maker",
-          "branch": "main",
-          "actor": "bgsarkariresult",
-          "u": "https://github.com/bgsarkariresult/SG-News18/actions/runs/45189398111"
         }
       ],
-      "time": "2026-12-24T07:32:24Z",
-      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51536106225",
-      "last_run_id": 51536106225,
-      "run_number": 295,
+      "time": "2026-12-24T13:53:55Z",
+      "url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51598310072",
+      "last_run_id": 51598310072,
+      "run_number": 296,
       "branch": "main",
       "event": "workflow_dispatch",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51536106225"
+      "html_url": "https://github.com/bgsarkariresult/SG-News18/actions/runs/51598310072"
     },
     {
       "name": "BG Podcast AI",
@@ -16901,6 +16901,34 @@
       "kind": "video",
       "status": "success",
       "runs": [
+        {
+          "id": 51619581761,
+          "number": 85,
+          "s": "success",
+          "t": "2026-12-24T16:02:21Z",
+          "started": "2026-12-24T15:56:35Z",
+          "created": "2026-12-24T15:56:35Z",
+          "d": 346,
+          "e": "schedule",
+          "n": "Run Job Reel Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51619581761"
+        },
+        {
+          "id": 51570498321,
+          "number": 84,
+          "s": "success",
+          "t": "2026-12-24T11:03:43Z",
+          "started": "2026-12-24T10:58:02Z",
+          "created": "2026-12-24T10:58:02Z",
+          "d": 341,
+          "e": "schedule",
+          "n": "Run Job Reel Bot",
+          "branch": "main",
+          "actor": "bgsarkariresult",
+          "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51570498321"
+        },
         {
           "id": 51482109102,
           "number": 83,
@@ -18064,14 +18092,14 @@
           "u": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/39532424434"
         }
       ],
-      "time": "2026-12-24T01:33:48Z",
-      "url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51482109102",
-      "last_run_id": 51482109102,
-      "run_number": 83,
+      "time": "2026-12-24T16:02:21Z",
+      "url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51619581761",
+      "last_run_id": 51619581761,
+      "run_number": 85,
       "branch": "main",
       "event": "schedule",
       "actor": "bgsarkariresult",
-      "html_url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51482109102",
+      "html_url": "https://github.com/bgsarkariresult/Bk-growup-/actions/runs/51619581761",
       "cron": "17 21 * * *",
       "next": "2026-12-24T21:17:00Z"
     },
@@ -18083,16 +18111,30 @@
       "tag": "Documentary",
       "cost": "",
       "kind": "video",
-      "status": "in_progress",
+      "status": "success",
       "runs": [
+        {
+          "id": 51576022467,
+          "number": 62,
+          "s": "success",
+          "t": "2026-12-24T12:50:16Z",
+          "started": "2026-12-24T11:31:55Z",
+          "created": "2026-12-24T11:31:55Z",
+          "d": 4701,
+          "e": "workflow_dispatch",
+          "n": "Documentary Bot",
+          "branch": "main",
+          "actor": "github-actions[bot]",
+          "u": "https://github.com/bgtechlab/documentary/actions/runs/51576022467"
+        },
         {
           "id": 51565997080,
           "number": 61,
-          "s": "in_progress",
-          "t": "2026-12-24T10:30:53Z",
+          "s": "success",
+          "t": "2026-12-24T11:32:04Z",
           "started": "2026-12-24T10:30:18Z",
           "created": "2026-12-24T10:30:18Z",
-          "d": 35,
+          "d": 3706,
           "e": "workflow_dispatch",
           "n": "Documentary Bot",
           "branch": "main",
@@ -18940,14 +18982,14 @@
           "u": "https://github.com/bgtechlab/documentary/actions/runs/45182675733"
         }
       ],
-      "time": "2026-12-24T10:30:53Z",
-      "url": "https://github.com/bgtechlab/documentary/actions/runs/51565997080",
-      "last_run_id": 51565997080,
-      "run_number": 61,
+      "time": "2026-12-24T12:50:16Z",
+      "url": "https://github.com/bgtechlab/documentary/actions/runs/51576022467",
+      "last_run_id": 51576022467,
+      "run_number": 62,
       "branch": "main",
       "event": "workflow_dispatch",
-      "actor": "bgtechlab",
-      "html_url": "https://github.com/bgtechlab/documentary/actions/runs/51565997080"
+      "actor": "github-actions[bot]",
+      "html_url": "https://github.com/bgtechlab/documentary/actions/runs/51576022467"
     }
   ],
   "sites": [
@@ -18958,6 +19000,11 @@
         {
           "t": "RRC Western Railway Apprentice Recruitment 2026 Notification Out for 6473 Posts, No Written Exam | Download Link & Details 2026 - BG Sarkari Result",
           "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/rrc-western-railway-apprentice-recruitment-2026-notification-out-for-6473-posts-no-written-exam.html",
+          "d": "2026-12-24"
+        },
+        {
+          "t": "RRB NTPC UG City Intimation Slip 2026-27 Out Today - Check CBT 1 Exam City for CEN 07/2026 | Download Link & Details 2026 - BG Sarkari Result",
+          "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/rrb-ntpc-ug-city-intimation-slip-2026-27-out-today-check-cbt-1-exam-city-for-cen-072026.html",
           "d": "2026-12-24"
         },
         {
@@ -18999,15 +19046,10 @@
           "t": "NLC Apprentice Recruitment 2027 – Apply Online for 544 Graduate & Technician Apprentice Posts | Download Link & Details 2026 - BG Sarkari Result",
           "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/nlc-apprentice-recruitment-2027-apply-online-for-544-graduate-technician-apprentice-posts.html",
           "d": "2026-12-22"
-        },
-        {
-          "t": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts | Download Link & Details 2026 - BG Sarkari Result",
-          "u": "https://bgsarkariresult.github.io/bgsarkariresult/jobs/kptcl-recruitment-2027-apply-online-for-1375-junior-station-attendant-and-junior-powerman-posts.html",
-          "d": "2026-12-22"
         }
       ],
       "days": {
-        "2026-12-24": 1,
+        "2026-12-24": 2,
         "2026-12-23": 5,
         "2026-12-22": 5,
         "2026-12-21": 3,
@@ -19104,12 +19146,17 @@
         "2026-08-27": 2,
         "2026-08-26": 7
       },
-      "total": 207
+      "total": 208
     },
     {
       "name": "SG News18",
       "url": "https://bgnewswab.github.io/sgnewswab/index.html",
       "articles": [
+        {
+          "t": "भारत और श्रीलंका के बीच दूसरा टी20 मुकाबला कटक में जारी",
+          "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=457",
+          "d": "2026-12-24"
+        },
         {
           "t": "जैक फ्रेजर मैक्गर्क ने बिग बैश लीग में जड़ा सबसे तेज शतक",
           "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=456",
@@ -19154,15 +19201,10 @@
           "t": "भारत बनाम श्रीलंका: श्रेयस अय्यर के लिए टी-20 सीरीज में काफी कुछ दांव पर",
           "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=448",
           "d": "2026-12-22"
-        },
-        {
-          "t": "भारत और श्रीलंका के बीच टी20 सीरीज की तैयारी",
-          "u": "https://bgnewswab.github.io/sgnewswab/article.html?id=447",
-          "d": "2026-12-21"
         }
       ],
       "days": {
-        "2026-12-24": 4,
+        "2026-12-24": 5,
         "2026-12-23": 3,
         "2026-12-22": 2,
         "2026-12-21": 2,
@@ -19194,7 +19236,7 @@
         "2026-11-24": 2,
         "2026-11-23": 4,
         "2026-11-22": 5,
-        "2026-11-21": 3
+        "2026-11-21": 2
       },
       "total": 100
     },
@@ -19202,6 +19244,11 @@
       "name": "TechGlow India",
       "url": "https://bgtechlab.github.io/bgtech/index.html",
       "articles": [
+        {
+          "t": "Portronics 20000 mAh 22.5 W Compact Power Bank Review (2026)",
+          "u": "https://bgtechlab.github.io/bgtech/products/portronics-20000-mah-22-5-w-compact-power-bank/",
+          "d": "2026-12-24"
+        },
         {
           "t": "LEVOIT Core Mini 46 cmph Covers 183 SqFt Review (2026)",
           "u": "https://bgtechlab.github.io/bgtech/products/levoit-core-mini-46-cmph-covers-183-sqft/",
@@ -19246,15 +19293,10 @@
           "t": "FastCares digital Watch Muskan Creations Digital Watch  - For Boys & Review (2026)",
           "u": "https://bgtechlab.github.io/bgtech/products/fastcares-digital-watch-muskan-creations-digital-watch-for-boys/",
           "d": "2026-12-21"
-        },
-        {
-          "t": "KENAVI™ Desktop full set intel Core i5 (8 GB DDR3/256 GB SSD/Windows Review (2026)",
-          "u": "https://bgtechlab.github.io/bgtech/products/kenavi-desktop-full-set-intel-core-i5-8-gb-ddr3-256-gb-ssd-windows/",
-          "d": "2026-12-20"
         }
       ],
       "days": {
-        "2026-12-24": 2,
+        "2026-12-24": 3,
         "2026-12-23": 3,
         "2026-12-22": 3,
         "2026-12-21": 1,
@@ -19329,7 +19371,7 @@
         "2026-08-11": 1,
         "2026-08-08": 1
       },
-      "total": 135
+      "total": 136
     }
   ],
   "websites": [
