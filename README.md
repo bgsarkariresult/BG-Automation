@@ -18,6 +18,10 @@ Hindi mobile-friendly dashboard for GitHub Actions automation, live workflow sta
 - `cloudflare/live-worker.js` — Live GitHub Actions API proxy
 - `sync.py` — Dashboard data synchronisation
 
+## Title Doctor
+
+`youtube.html` में Title Doctor card है। यह हर repo की public `title_state.json` पढ़ता है (अभी सिर्फ़ SG-News18)। नया repo जोड़ने के लिए `TD_REPOS` में नाम लिखें। (जोड़ा: 2026-12-24)
+
 ## Data flow
 
 The dashboard reads the public `data/dashboard.json` for channels/sites/history and also requests the Cloudflare Live API for current GitHub Actions status. The Live Worker keeps the GitHub token server-side.

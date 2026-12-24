@@ -2,7 +2,27 @@
 <html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>YouTube Studio</title><link rel="stylesheet" href="app.css?v=20261203-notitle"></head><body><script src="app.js?v=20261203-notitle"></script>
 <script>
 let sel='all';
-boot('youtube.html','YouTube Studio',d=>{window.YD=d;draw()});
+// Title Doctor का record; बाकी repos में जुड़ने पर यहाँ उनका नाम जोड़ें
+const TD_REPOS=['SG-News18'];
+let td=null;
+async function loadTitles(){
+ const got=await Promise.all(TD_REPOS.map(async repo=>{
+  try{const r=await fetch(`https://raw.githubusercontent.com/bgsarkariresult/${repo}/main/title_state.json?t=${Date.now()}`,{cache:'no-store'});
+   if(r.status===404)return {repo,rows:[]};
+   if(!r.ok)throw new Error(r.status);
+   return {repo,rows:Object.entries(await r.json()).map(([id,v])=>({id,repo,...v}))}}
+  catch(e){return {repo,rows:[],error:true}}}));
+ td=got;if(window.YD)draw()}
+function titleCard(){
+ let h='<div class="card"><h2 class="hd">✏️ Title Doctor</h2>';
+ if(!td)return h+'<small>Load ho raha hai…</small></div>';
+ const bad=td.filter(x=>x.error).map(x=>x.repo);
+ const rows=td.flatMap(x=>x.rows).sort((a,b)=>String(b.changed_at||b.suggested_at).localeCompare(String(a.changed_at||a.suggested_at)));
+ const state=r=>r.status==='suggested'?'💡 Sirf sujhav, badla nahi':r.status==='changed'?'⏳ Badal diya, 48 ghante baad jaanch':r.views_after==null?'❔ Views nahi mile':r.views_after>=200?'✅ Safal':'➖ 200 se kam';
+ h+=rows.length?`<div class="tbw"><table class="tb"><tr><th>Channel repo</th><th>Purana → Naya title</th><th>Views pehle → baad</th><th>Status</th></tr>${rows.map(r=>`<tr><td>${esc(r.repo)}</td><td style="white-space:normal;min-width:240px"><small>${esc(r.old_title)}</small><br><a href="https://youtu.be/${esc(r.id)}" target="_blank" rel="noopener"><b>${esc(r.new_title)}</b></a></td><td>${esc(r.views_before??'—')} → ${esc(r.views_after??'…')}</td><td>${state(r)}</td></tr>`).join('')}</table></div>`:(bad.length?'':'<small>Abhi koi title nahi badla.</small>');
+ if(bad.length)h+=`<small>⚠️ Record load nahi hua: ${bad.map(esc).join(', ')}</small>`;
+ return h+'</div>'}
+boot('youtube.html','YouTube Studio',d=>{window.YD=d;draw();loadTitles()});
 function pick(id){sel=id;draw()}
 function draw(){
  const d=window.YD,ok=d.channels.filter(c=>!c.error&&c.icon),bad=d.channels.filter(c=>c.error);
@@ -16,5 +36,5 @@ function draw(){
  else{body=`<div class="card"><div class="row" style="justify-content:flex-start;gap:14px"><img src="${esc(c.icon)}" alt="" style="width:72px;height:72px;border-radius:50%"><div><h2>${esc(c.name)}</h2><small><a href="https://www.youtube.com/channel/${esc(c.id)}" target="_blank" rel="noopener">YouTube ↗</a> • <a href="https://studio.youtube.com/channel/${esc(c.id)}" target="_blank" rel="noopener">Studio ↗</a></small></div></div></div>
   <div class="stats">${T('Subscribers',fmt(c.subs))}${T('Kul Views',fmt(c.views))}${T('Videos',fmt(c.videos))}${T('Avg views/video',avg(c))}</div>
   <div class="card"><h2 class="hd">Naye video</h2><div class="vg">${(c.latest||[]).map(v=>`<a class="vc" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt=""><b>${esc(v.title)}</b><small>${esc(v.date)} • 👁 ${fmt(v.views)}</small></a>`).join('')||'<small>Koi video nahi.</small>'}</div></div>`}
- $('#main').innerHTML=chips+body+(bad.length?`<div class="card"><small>Channel ID baaki: ${bad.map(x=>esc(x.name)).join(', ')} — <a href="https://github.com/bgsarkariresult/BG-Automation/edit/main/config.json" target="_blank" rel="noopener">config.json</a> me asli ID daalo.</small></div>`:'')+`<div class="card"><small>Watch time sirf YouTube Analytics API (OAuth login) se milta hai, isliye yahan nahi hai.</small></div>`}
+ $('#main').innerHTML=chips+body+titleCard()+(bad.length?`<div class="card"><small>Channel ID baaki: ${bad.map(x=>esc(x.name)).join(', ')} — <a href="https://github.com/bgsarkariresult/BG-Automation/edit/main/config.json" target="_blank" rel="noopener">config.json</a> me asli ID daalo.</small></div>`:'')+`<div class="card"><small>Watch time sirf YouTube Analytics API (OAuth login) se milta hai, isliye yahan nahi hai.</small></div>`}
 </script></body></html>
