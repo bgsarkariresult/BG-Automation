@@ -179,9 +179,9 @@ const youtubeBots=[careerBot,...(hasSgNewsMainChannel?bots:[...bots,sgNewsBotFal
  '<div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input class="lk" id="qBox" type="search" value="'+esc(UI.q)+'" oninput="setQuery(this.value)" placeholder="🔍 project खोजें…" aria-label="project खोजें" autocomplete="off" style="flex:1;min-width:150px">'+[['all','सब'],['run','चल रहे'],['fail','असफल']].map(x=>'<button class="btn '+(UI.f===x[0]?'':'g')+'" type="button" aria-pressed="'+(UI.f===x[0])+'" onclick="setFilter(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div></div>'+
  '<div class="card"><h2>⏳ चल रहे हैं</h2>'+(running.map(b=>{const u=safeUrl(b.url);return '<div class="li"><span>'+esc(b.name)+(typeof progKey==='function'?'<span class="bgp-slot" style="display:block" data-k="'+esc(progKey({repo:b.repo,workflow:workflowFor(b)}))+'"></span>':'')+'</span>'+(u!=='#'?'<a class="t" href="'+esc(u)+'" target="_blank" rel="noopener">देखें</a>':'')+'</div>'}).join('')||'<small>अभी कोई automation नहीं चल रहा।</small>')+'</div>'+
  '<div class="card"><h2>❌ असफल + Errors</h2>'+(fails.map(b=>{
-   const s=slugOf(b);REG[s]=b;const f=b.failed||{},r0=(b.runs&&b.runs[0])||{},u=safeUrl(f.url||r0.u||b.url),noWf=!workflowFor(b);
+   const s=slugOf(b);REG[s]=b;const f=Object.assign({},b.failed,b.failed&&WHY[b.failed.run_id]),r0=(b.runs&&b.runs[0])||{},u=safeUrl(f.url||r0.u||b.url),noWf=!workflowFor(b);
    const why=(f.job||f.step)?('फ़ेल: '+esc(f.job||'—')+' → '+esc(f.step||'—')):('स्थिति: '+esc(stateMeta(latestState(b)).l));
-   return '<div class="li"><span><b>'+esc(b.name)+'</b><br><small>'+why+' • '+ago(f.t||r0.t)+'</small></span><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" type="button" onclick="startBot(\''+s+'\',\'rerun\')" '+(noWf||UI.busy[s]?'disabled':'')+'>'+ (UI.busy[s]?'⏳ शुरू हो रहा…':'▶ दोबारा चलाएँ')+'</button>'+(u!=='#'?'<a class="btn g t" href="'+esc(u)+'" target="_blank" rel="noopener">Log</a>':'')+'</div></div>'
+   return '<div class="li"><span><b>'+esc(b.name)+'</b><br><small>'+why+' • '+ago(f.t||r0.t)+'</small></span><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" type="button" onclick="startBot(\''+s+'\',\'rerun\')" '+(noWf||UI.busy[s]?'disabled':'')+'>'+ (UI.busy[s]?'⏳ शुरू हो रहा…':'▶ दोबारा चलाएँ')+'</button>'+(!(f.job||f.step)&&f.run_id?'<button class="btn g" type="button" onclick="showWhy(\''+s+'\')">❓ वजह</button>':'')+(u!=='#'?'<a class="btn g t" href="'+esc(u)+'" target="_blank" rel="noopener">Log</a>':'')+'</div></div>'
  }).join('')||'<small>कोई असफल run नहीं।</small>')+'<small id="rerunMsg" role="status" aria-live="polite" style="display:block;margin-top:6px"></small></div>'+
  '<div class="card" id="liveLogPanel" hidden><div class="hd"><h2>💻 Live Logs <small id="liveLogTitle"></small></h2><button class="btn g" type="button" onclick="closeLiveLogs()">✕ बंद करें</button></div><div id="liveLogBody"><small>प्रोजेक्ट चुनें।</small></div></div>'+
  '<div class="card"><h2>🌐 Websites <small>(वेबसाइट)</small></h2><div class="sites">'+(siteBots.filter(match).map(renderProjectCard).join('')||none)+'</div><button class="btn g" type="button" onclick="addProject(\'website\')">＋ Add Website</button></div>'+
@@ -301,7 +301,7 @@ function closeLiveLogs(){const L=UI.log;clearTimeout(L.timer);L.token++;L.repo=n
 async function pollLogs(){
  const L=UI.log;if(!L.repo)return;clearTimeout(L.timer);if(document.hidden){L.timer=setTimeout(pollLogs,5000);return}
  const tok=++L.token;try{
-  const data=await callWorker({action:'logs',repo:L.repo,workflow:L.workflow},false,true);if(tok!==L.token||!L.repo)return;
+  const quiet=!!L.pinAsked;L.pinAsked=true;const data=await callWorker({action:'logs',repo:L.repo,workflow:L.workflow},false,quiet);if(tok!==L.token||!L.repo)return;
   if(!data.ok)throw new Error(data.error||('HTTP '+(data.status||'error')));
   const lines=Array.isArray(data.lines)?data.lines:[],jobs=Array.isArray(data.jobs)?data.jobs:[];
   L.state.term=lines.length?lines.join('\n'):'⏳ Raw log lines अभी GitHub से नहीं मिलीं। Status हर 5 सेकंड में refresh हो रहा है।';
@@ -314,6 +314,15 @@ async function pollLogs(){
  }catch(e){L.state.msg='❌ '+e.message;paintLogs();L.timer=setTimeout(pollLogs,7000)}
 }
 
+const WHY={};
+async function showWhy(s){
+ const b=REG[s],id=b&&b.failed&&b.failed.run_id;if(!id)return;
+ try{
+  const d=await (await fetch(WORKER_URL+'api/failed?repo='+encodeURIComponent(b.repo)+'&run_id='+id)).json();
+  if(!d.ok||!d.failed)throw new Error(d.error||'वजह नहीं मिली');
+  WHY[id]=d.failed;if(LASTD)renderControl(LASTD);
+ }catch(e){const m=document.getElementById('rerunMsg');if(m)m.textContent='❌ '+e.message+' — Log बटन से देखें'}
+}
 function getPin(){try{return localStorage.getItem('bg_pin')||''}catch(_){return''}}
 function savePin(p){try{localStorage.setItem('bg_pin',p)}catch(_){}}
 function clearPin(){try{localStorage.removeItem('bg_pin')}catch(_){}}

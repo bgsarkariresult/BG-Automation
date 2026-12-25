@@ -51,3 +51,9 @@ Dashboard status polling is intentionally throttled to about **45 seconds** whil
 GitHub Pages serves the static dashboard from the repository. The Cloudflare Worker is deployed separately and must have its GitHub token configured as a Worker secret (for example `GH_TOKEN`).
 
 After changing the Worker, purge/refresh its cache as appropriate. Browser/PWA users may need to reload once after a service-worker update.
+
+## Cloudflare Worker (2026-12-24)
+
+- `cloudflare/bg-runf-worker.js` — scheduler + dashboard API: POST पर PIN (`DASH_PIN`), fail की वजह click पर (`/api/failed`), status cache 60 सेकंड।
+- `cloudflare/bg-ai-worker.js` — AI backup: Gemini → Groq → Workers AI।
+- लगाने के कदम: `cloudflare/SETUP.md`। code रिपो में है; Cloudflare पर deploy हाथ से करना है।
