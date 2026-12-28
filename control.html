@@ -335,7 +335,7 @@ async function callWorker(payload,retried,silent){
  if(pinNeeded){
   clearPin(); /* गलत/पुराना PIN हटाएँ ताकि अटका न रहे */
   if(!retried&&!silent){const p=await askPin();if(p)return callWorker(payload,p,silent)}
- }else if(retried&&data.ok)savePin(retried); /* PIN तभी save, जब Worker उसे मान ले */
+ }else if(retried&&(data.ok||data.repo))savePin(retried); /* data.repo = PIN पास हुआ, error बाद का है */
  return data;
 }
 async function runSync(){
