@@ -402,7 +402,7 @@ async function startBot(s,mode){
    setTimeout(()=>window.refreshDashboard&&window.refreshDashboard(),5000);
   }else{
    const code=data.status||'';let msg=data.error||data.message||'unknown';
-   if(code===401)msg='PIN नहीं दिया गया, या वह Cloudflare के DASH_PIN से मेल नहीं खाता।';
+   if(code===401)msg=/pin/i.test(String(data.error||''))?'PIN नहीं दिया गया, या वह Cloudflare के DASH_PIN से मेल नहीं खाता।':'GitHub ने token अस्वीकार किया। Cloudflare में '+(data.token||'GH_TOKEN')+' नया डालें।';
    if(code===404)msg='Repo/workflow नहीं मिला: '+b.repo+' / '+wf;
    if(code===422)msg='GitHub ने request reject की (422). Required input या workflow configuration check करें।';
    say('❌ Worker error '+code+': '+String(msg).slice(0,260));
