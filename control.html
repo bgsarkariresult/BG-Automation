@@ -107,8 +107,9 @@ function askPin(){
   const o=document.createElement('div');
   o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
   o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:9999;padding:16px';
-  o.innerHTML='<form style="background:var(--cd);color:var(--tx);border:1px solid var(--bd2);border-radius:14px;padding:18px;width:100%;max-width:320px;display:grid;gap:10px"><b>🔐 PIN डालें</b><input class="lk" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" aria-label="PIN"><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn g" type="button" data-x>रद्द करें</button><button class="btn" type="submit">ठीक है</button></div></form>';
+  o.innerHTML='<form style="background:var(--cd);color:var(--tx);border:1px solid var(--bd2);border-radius:14px;padding:18px;width:100%;max-width:320px;display:grid;gap:10px"><b>🔐 PIN डालें</b><input class="lk" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="PIN / Password" aria-label="PIN"><label style="display:flex;gap:6px;align-items:center;font-size:13px"><input type="checkbox" data-s> PIN दिखाएँ</label><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn g" type="button" data-x>रद्द करें</button><button class="btn" type="submit">ठीक है</button></div></form>';
   const f=o.firstChild,i=f.querySelector('input');
+  f.querySelector('[data-s]').onchange=e=>{i.type=e.target.checked?'text':'password'};
   const done=v=>{o.remove();res(v)};
   f.addEventListener('submit',e=>{e.preventDefault();done(i.value.trim()||null)});
   f.querySelector('[data-x]').onclick=()=>done(null);
@@ -401,7 +402,7 @@ async function startBot(s,mode){
    setTimeout(()=>window.refreshDashboard&&window.refreshDashboard(),5000);
   }else{
    const code=data.status||'';let msg=data.error||data.message||'unknown';
-   if(code===401)msg='PIN गलत है या ज़रूरी है — दोबारा कोशिश करें।';
+   if(code===401)msg='PIN नहीं दिया गया, या वह Cloudflare के DASH_PIN से मेल नहीं खाता।';
    if(code===404)msg='Repo/workflow नहीं मिला: '+b.repo+' / '+wf;
    if(code===422)msg='GitHub ने request reject की (422). Required input या workflow configuration check करें।';
    say('❌ Worker error '+code+': '+String(msg).slice(0,260));

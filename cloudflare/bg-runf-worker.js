@@ -308,7 +308,7 @@ export default {
       return response({ ok: false, error: "Cloudflare secret DASH_PIN missing hai" }, 503);
     }
 
-    if (!body || typeof body.pin !== "string" || body.pin !== env.DASH_PIN) {
+    if (!body || typeof body.pin !== "string" || body.pin.trim() !== String(env.DASH_PIN).trim()) {
       return response({ ok: false, status: 401, error: "PIN गलत है या नहीं दिया गया" }, 401);
     }
 
